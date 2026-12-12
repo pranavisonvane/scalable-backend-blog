@@ -1,0 +1,15 @@
+{
+  "name": "scalable-backend-blog",
+  "version": "1.0.0",
+  "description": "A beginner-friendly blog about building scalable backend systems with Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
